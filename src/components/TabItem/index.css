@@ -1,0 +1,24 @@
+.tab-item {
+  margin-left: 0;
+  margin-right: 0;
+  padding-bottom: 10px;
+}
+
+.active-tab-item {
+  border-bottom: 4px solid #fec643;
+}
+
+.tab-button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.active-tab-item .tab-button {
+  color: #fec643;
+}

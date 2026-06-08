@@ -1,0 +1,46 @@
+.navbar-container {
+  background-color: #2c0e3a;
+  background-size: cover;
+  height: 10vh;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo {
+  height: 40px;
+  width: 170px;
+}
+
+.score-timer-container {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.score-text {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.st-styles {
+  color: #fec653;
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.timer-container {
+  display: flex;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.timer-logo {
+  height: 25px;
+  width: 25px;
+  margin-right: 10px;
+}
